@@ -1,0 +1,2 @@
+# StudentManagementsystem
+management syatem
